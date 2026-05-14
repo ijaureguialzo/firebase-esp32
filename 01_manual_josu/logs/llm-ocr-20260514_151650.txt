@@ -1,0 +1,68 @@
+
+  ██╗     ██╗     ███╗   ███╗       ██████╗  ██████╗██████╗
+  ██║     ██║     ████╗ ████║      ██╔═══██╗██╔════╝██╔══██╗
+  ██║     ██║     ██╔████╔██║      ██║   ██║██║     ██████╔╝
+  ██║     ██║     ██║╚██╔╝██║      ██║   ██║██║     ██╔══██╗
+  ███████╗███████╗██║ ╚═╝ ██║      ╚██████╔╝╚██████╗██║  ██║
+  ╚══════╝╚══════╝╚═╝     ╚═╝       ╚═════╝  ╚═════╝╚═╝  ╚═╝
+
+Se encontraron 3 PDF(s) y 0 directorio(s) con imágenes (3 proyecto(s) en total).
+Pulsa Escape en cualquier momento para detener el procesamiento o S para omitir una página.
+
+Procesando: /Users/widemos/proyectos/firebase-esp32/01_manual_josu/Práctica 1 - Instalación del entorno.pdf
+Markdown:   /Users/widemos/proyectos/firebase-esp32/01_manual_josu/Práctica_1_-_Instalación_del_entorno.md
+
+  Página 1/8 — OK (00:07) — media 00:07/pág — estimado restante: 00:55
+  Página 2/8 — OK (00:05) — media 00:06/pág — estimado restante: 00:39
+  Página 3/8 — OK (00:06) — media 00:06/pág — estimado restante: 00:32
+  Página 4/8 — OK (00:10) — media 00:07/pág — estimado restante: 00:29
+  Página 5/8 — OK (00:08) — media 00:07/pág — estimado restante: 00:22
+  Página 6/8 — OK (00:07) — media 00:07/pág — estimado restante: 00:15
+  Página 7/8 — OK (00:08) — media 00:07/pág — estimado restante: 00:07
+  Página 8/8 — OK (00:06) — media 00:07/pág — estimado restante: 00:00
+
+  8 página(s) procesada(s) correctamente.
+
+Procesando: /Users/widemos/proyectos/firebase-esp32/01_manual_josu/Práctica 2 - Blink!.pdf
+Markdown:   /Users/widemos/proyectos/firebase-esp32/01_manual_josu/Práctica_2_-_Blink!.md
+
+  Página 1/16 — OK (00:04) — media 00:04/pág — estimado restante: 01:10
+  Página 2/16 — OK (00:06) — media 00:05/pág — estimado restante: 01:18
+  Página 3/16 — OK (00:07) — media 00:06/pág — estimado restante: 01:20
+  Página 4/16 — OK (00:06) — media 00:06/pág — estimado restante: 01:14
+  Página 5/16 — OK (00:07) — media 00:06/pág — estimado restante: 01:10
+  Página 6/16 — OK (00:09) — media 00:06/pág — estimado restante: 01:09
+  Página 7/16 — OK (00:07) — media 00:07/pág — estimado restante: 01:03
+  Página 8/16 — OK (00:08) — media 00:07/pág — estimado restante: 00:58
+  Página 9/16 — OK (00:07) — media 00:07/pág — estimado restante: 00:50
+  Página 10/16 — OK (00:06) — media 00:07/pág — estimado restante: 00:43
+  Página 11/16 — OK (00:07) — media 00:07/pág — estimado restante: 00:36
+  Página 12/16 — OK (00:06) — media 00:07/pág — estimado restante: 00:28
+  Página 13/16 — OK (00:13) — media 00:07/pág — estimado restante: 00:23
+  Página 14/16 — OK (00:06) — media 00:07/pág — estimado restante: 00:15
+  Página 15/16 — OK (00:07) — media 00:07/pág — estimado restante: 00:07
+  Página 16/16 — OK (00:07) — media 00:07/pág — estimado restante: 00:00
+
+  16 página(s) procesada(s) correctamente.
+
+Procesando: /Users/widemos/proyectos/firebase-esp32/01_manual_josu/Práctica 3 - Firebase.pdf
+Markdown:   /Users/widemos/proyectos/firebase-esp32/01_manual_josu/Práctica_3_-_Firebase.md
+
+  Página 1/11 — OK (00:04) — media 00:04/pág — estimado restante: 00:46
+  Página 2/11 — OK (00:06) — media 00:05/pág — estimado restante: 00:51
+  Página 3/11 — OK (00:08) — media 00:06/pág — estimado restante: 00:52
+  Página 4/11 — OK (00:07) — media 00:06/pág — estimado restante: 00:47
+  Página 5/11 — OK (00:06) — media 00:06/pág — estimado restante: 00:40
+  Página 6/11 — OK (00:07) — media 00:06/pág — estimado restante: 00:33
+  Página 7/11 — OK (00:08) — media 00:06/pág — estimado restante: 00:27
+  Página 8/11 — OK (00:09) — media 00:07/pág — estimado restante: 00:22
+  Página 9/11 — OK (00:09) — media 00:07/pág — estimado restante: 00:15
+  Página 10/11 — OK (00:12) — media 00:08/pág — estimado restante: 00:08
+  Página 11/11 — OK (00:05) — media 00:07/pág — estimado restante: 00:00
+
+  11 página(s) procesada(s) correctamente.
+
+  Tokens de entrada (prompt):  62,510
+  Tokens de salida (completion): 9,232
+  Tokens totales:                71,742
+
